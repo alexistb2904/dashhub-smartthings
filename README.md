@@ -2,6 +2,10 @@
 
 Control your SmartThings home from a DashHub screen: lights, plugs, thermostats and air conditioners, Samsung TVs, locks, blinds, garage doors, washers, dryers, dishwashers, fridges, robot vacuums, scenes and home modes.
 
+![SmartThings widgets on a DashHub screen: home status, a room, a TV remote, an air conditioner, a washer, power use, scenes and home modes](screenshots/overview.png)
+
+![The controls of a SmartThings light](screenshots/controls.png)
+
 ## Widgets
 
 | Widget | What it does |
